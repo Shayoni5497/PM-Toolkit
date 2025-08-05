@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pac-Man Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-display">
+                <span>HIGH SCORE</span>
+                <span id="high-score">00000</span>
+            </div>
+            <div class="score-display">
+                <span>SCORE</span>
+                <span id="current-score">00000</span>
+            </div>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            <!-- Maze will be generated here -->
+        </div>
+        
+        <div class="game-info">
+            <div class="lives-display">
+                <span>Lives: </span>
+                <div id="lives-container">
+                    <span class="life">🟡</span>
+                    <span class="life">🟡</span>
+                    <span class="life">🟡</span>
+                </div>
+            </div>
+            <div class="game-status" id="game-status">Use arrow keys to move!</div>
+        </div>
+        
+        <div class="controls">
+            <h3>Controls:</h3>
+            <p>Use arrow keys (↑ ↓ ← →) to move Pac-Man</p>
+            <p>Eat all dots to win!</p>
+            <p>Avoid the red ghost!</p>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
